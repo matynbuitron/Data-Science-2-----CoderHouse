@@ -61,7 +61,7 @@ Se comparó un modelo lineal base (**Ridge Regression**) frente a dos ensambles 
 ## 5. Estructura del Repositorio
 
 ```text
-├── gpu_pricing_xgboost_shap.ipynb   # Notebook principal reproducible con todo el pipeline
+├── ProyectoDS2.ipynb   # Notebook principal reproducible con todo el pipeline
 ├── requirements.txt                 # Dependencias del proyecto
 └── README.md                        # Documentación general y resultados
 ```
@@ -80,4 +80,4 @@ Se comparó un modelo lineal base (**Ridge Regression**) frente a dos ensambles 
    ```bash
    pip install -r requirements.txt
    ```
-3. Abrir Jupyter Notebook o VS Code y ejecutar `gpu_pricing_xgboost_shap.ipynb` de principio a fin.
+3. Abrir Jupyter Notebook o VS Code y ejecutar `ProyectoDS2.ipynb` de principio a fin.
