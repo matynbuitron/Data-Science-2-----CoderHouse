@@ -64,3 +64,20 @@ Se comparó un modelo lineal base (**Ridge Regression**) frente a dos ensambles 
 ├── gpu_pricing_xgboost_shap.ipynb   # Notebook principal reproducible con todo el pipeline
 ├── requirements.txt                 # Dependencias del proyecto
 └── README.md                        # Documentación general y resultados
+```
+
+---
+
+## 6. Cómo Reproducir el Proyecto
+
+### Opción A: Ejecución en Google Colab (Recomendada)
+1. Abrir el archivo `.ipynb` directamente en Google Colab.
+2. Ejecutar **Entorno de ejecución → Ejecutar todas** (la primera celda instala automáticamente las dependencias necesarias y descarga los datasets desde GitHub).
+
+### Opción B: Ejecución Local
+1. Clonar este repositorio desde GitHub y entrar a la carpeta del proyecto.
+2. Instalar las dependencias ejecutando:
+   ```bash
+   pip install -r requirements.txt
+   ```
+3. Abrir Jupyter Notebook o VS Code y ejecutar `gpu_pricing_xgboost_shap.ipynb` de principio a fin.
